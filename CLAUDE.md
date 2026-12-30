@@ -106,7 +106,7 @@ YYYY-MM-DD-제목.md
 ---
 layout: post
 title: "브라우저 캐싱 문제를 React Query로 해결하기"
-date: 2026-08-30 14:00:00 +0900
+date: 2026-08-30
 categories: [Frontend]
 tags: [react, react-query, caching]
 ---
@@ -116,7 +116,8 @@ tags: [react, react-query, caching]
 |------|-----------|------|
 | `layout` | 필수 | 테마에서 제공하는 레이아웃 이름 (보통 `post`) |
 | `title` | 필수 | 글 제목. 콜론(`:`) 등 특수문자 포함 시 반드시 따옴표로 감싼다 |
-| `date` | 필수 | 파일명 날짜와 일치, 한국 시간대 `+0900` 명시 |
+| `date` | 필수 | 파일명 날짜와 일치, 시간은 적지 않고 `YYYY-MM-DD`만 |
+| `order` | 같은 날 글이 2개 이상일 때 | 그날 올린 순서대로 1, 2, 3… (큰 숫자가 목록 위에 나온다) |
 | `categories` | 권장 | 1~2개, 대분류 중심 |
 | `tags` | 권장 | 3~5개, 소문자 |
 
@@ -171,7 +172,7 @@ Agent는 초안 작성 시 아래 골격을 따른다. **Front Matter를 포함�
 ---
 layout: post
 title: "[문제 중심의 제목 — 'OO 기술 사용기'가 아닌 'OO 문제를 OO로 해결하기']"
-date: YYYY-MM-DD HH:MM:SS +0900
+date: YYYY-MM-DD
 categories: [카테고리]
 tags: [태그1, 태그2, 태그3]
 mermaid: true

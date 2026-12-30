@@ -2,6 +2,7 @@
 layout: post
 title: "Java - 헷갈리는 용어 정리 (261007 기준)"
 date: 2026-10-07
+order: 1
 categories: [java]
 tags: [terms]
 ---

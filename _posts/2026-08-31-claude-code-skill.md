@@ -1,9 +1,10 @@
 ---
-
-## layout: post
+layout: post
 title: "클로드 코드 스킬(Skill) 정리"
 date: 2026-08-31
+order: 1
 mermaid: true
+---
 
 ## 들어가며
 

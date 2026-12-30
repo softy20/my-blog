@@ -14,7 +14,14 @@
     {% else %}
     <div class="container">
         <div class="row posts-grid">
-            {% for post in site.posts %}
+            {% comment %} 같은 날짜의 글은 order 숫자가 큰 것이 먼저 나온다 {% endcomment %}
+            {% assign ordered = "" | split: "" %}
+            {% assign days = site.posts | group_by_exp: "p", "p.date | date: '%Y-%m-%d'" %}
+            {% for day in days %}
+            {% assign same_day = day.items | sort: "order" | reverse %}
+            {% assign ordered = ordered | concat: same_day %}
+            {% endfor %}
+            {% for post in ordered %}
             {% assign img_n = forloop.index0 | modulo: 6 | plus: 1 %}
             <div class="col-lg-4 col-sm-6">
                 <a href="{{ post.url | relative_url }}" class="post-card wow fadeInUp"{% if forloop.index0 != 0 %} data-wow-delay=".{{ forloop.index0 | modulo: 3 }}s"{% endif %}>

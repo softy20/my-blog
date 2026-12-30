@@ -2,6 +2,7 @@
 layout: post
 title: "커밋, 푸시, 풀 정리"
 date: 2026-08-31
+order: 2
 mermaid: true
 ---
 

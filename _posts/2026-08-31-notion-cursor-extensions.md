@@ -2,6 +2,7 @@
 layout: post
 title: "노션 vs Cursor, 구글/슬랙 연결 정리"
 date: 2026-08-31
+order: 4
 ---
 
 오늘은 "확장 프로그램"이라는 말이 헷갈려서 정리해봅니다.
