@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "후순위로 밀리는 동아리 업무, 자동화 MVP로 해결하기 (기획편)"
-date: 2026-08-31 20:00:00 +0900
+date: 2026-08-31
 categories: [MVP]
 tags: [mvp, 기획, prd, json, markdown]
 mermaid: true

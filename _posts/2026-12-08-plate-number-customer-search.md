@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Module3 차량 번호 기반 고객 검색 개선"
-date: 2026-12-08 18:00:00 +0900
+date: 2026-12-08
 categories: [Database]
 tags: [mysql, jpa, query, performance]
 ---
